@@ -48,6 +48,10 @@ instructions still determine the group's assigned slot and submission details.
 
 # Active Work
 
+- **2026-12-08 continuation owners (newest)**: Mac read-only waiting supervisors 17478/17479/17480 are live at `results/coordination/matched-scale-search-20261208-continuation` and will ONLY admit previously unrun meta-search IDs after original owners 26591/26592/26593 reach terminal and release PID; 12-hour post-drain admission, AC gate, no retries or partial-result restarts. OMEN training WMI22236 (`results/coverage4096x8-20261207-r2`) still running (epoch12/20 checked 2026-12-07T23:59Z); new WMI24236 / WSL16046 is **waiting only** at `results/coordination/coverage4096x8-search-20261208` for full training completion + CUDA locks, then executes matched MACE2048 vs new4096x8 on 16 frozen meta endpoints, at most 12h new admission, zero retries. Roommate receives no work. Read live host states, not this static handoff.
+
+- **2026-12-07 newer live state**: Mac three CPU owners 26591/26592/26593 perform 80 meta-development matched searches at `results/coordination/matched-scale-search-20261207`; 240 planned three-model units, AC gate, 12-hour new admission cutoff at 2026-12-08T02:27:39Z. OMEN owner 22236 runs new 4096x8 public-label preparation/training in `results/coverage4096x8-20261207-r2`; preparation started, full 20-epoch first-seed CUDA training is queued in the same owner; conditional second-seed gate, not guaranteed. Roommate excluded by user. Original scientific failures preserved in older `coverage4096x8-20261207`; DO NOT restart that directory. Read Mac `results/coordination/dispatch-20261207-two-host/dispatch-receipt.json` and LIVE host state; older owner PIDs below are historical. No prospective evaluation, no DFT/label merge.
+
 - 2026-11-28 02:16Z research continuation (user explicitly authorized more bounded
   compute): OMEN phase-1 128 existing meta-development DFT paths for both
   MACE2048/4096 complete (first script stopped after writing metrics due missing
